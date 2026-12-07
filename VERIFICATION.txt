@@ -1,0 +1,3 @@
+Verified 7 December 2026 using Node.js v22.17.1.
+12 calculation/validation tests passed; production build passed.
+Browser checks passed: default EMI, zero interest, monthly tenure, Enter-key submission, invalid-field errors and focus, stale-result clearing, reset, desktop/mobile layout without horizontal document overflow. No console errors or warnings observed.
