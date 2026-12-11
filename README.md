@@ -1,4 +1,5 @@
 # Loan EMI Calculator
+# Built as a technical hiring assignment for **Credit Samadhaan**.
 
 A responsive loan EMI calculator built with React and Vite. It calculates monthly EMI, total interest and total repayment.
 
